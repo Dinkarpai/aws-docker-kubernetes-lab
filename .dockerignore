@@ -1,0 +1,8 @@
+.git
+__pycache__
+tests
+k8s
+screenshots
+*.tar
+*.pem
+.env

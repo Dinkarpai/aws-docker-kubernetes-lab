@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.tar
+*.pem
+*.key
+.env
+.DS_Store
